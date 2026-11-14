@@ -115,3 +115,4 @@ matriz[13:16, 13] = "*"
 
 for fila in matriz:
     print("".join(fila))
+# ver tu casita

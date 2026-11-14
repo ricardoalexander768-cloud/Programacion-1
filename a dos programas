@@ -1,0 +1,22 @@
+warning: in the working copy of 'casita/casita.py', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/casita/casita.py b/casita/casita.py[m
+[1mindex c4d5237..46faf26 100644[m
+[1m--- a/casita/casita.py[m
+[1m+++ b/casita/casita.py[m
+[36m@@ -115,3 +115,4 @@[m [mmatriz[13:16, 13] = "*"[m
+ [m
+ for fila in matriz:[m
+     print("".join(fila))[m
+[32m+[m[32m# ver tu casita[m
+[1mdiff --git a/memorama/memorama.py b/memorama/memorama.py[m
+[1mindex 83d8a34..ee7feed 100644[m
+[1m--- a/memorama/memorama.py[m
+[1m+++ b/memorama/memorama.py[m
+[36m@@ -37,4 +37,5 @@[m [mwhile descubiertas.sum() < baraja.size:[m
+     else:[m
+         print("No son iguales")[m
+ [m
+[31m-print("Ganaste")[m
+\ No newline at end of file[m
+[32m+[m[32mprint("Ganaste")[m
+[32m+[m[32m# ojala tengas suerte[m

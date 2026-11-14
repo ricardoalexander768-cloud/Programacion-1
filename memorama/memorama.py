@@ -38,3 +38,4 @@ while descubiertas.sum() < baraja.size:
         print("No son iguales")
 
 print("Ganaste")
+# ojala tengas suerte
