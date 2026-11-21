@@ -50,3 +50,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    # Comprueba que el dato ingresado sea valido

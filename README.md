@@ -19,3 +19,5 @@ al ejecutarlo nos dara unos numeros con signos de interogacion y debemos de atin
 ### fecha del dia
 al ejecutarlo nos pide el año de 1980 al 2026, luego un numero del mes 1-12, luego dia del mes 1-31,y con eso nos dice q dia exacto es,si es lunes,martes,miercoles,jueves,viernes,sabado,domingo.
 
+### mensaje secretro
+ver que el mensaje sea valido y secreto 
