@@ -17,7 +17,8 @@ nos da la temperatura de la ciudad depende de las cosas q le pondremos al ejecut
 al ejecutarlo nos dara unos numeros con signos de interogacion y debemos de atinar q numeros son pares
 
 ### fecha del dia
-al ejecutarlo nos pide el año de 1980 al 2026, luego un numero del mes 1-12, luego dia del mes 1-31,y con eso nos dice q dia exacto es,si es lunes,martes,miercoles,jueves,viernes,sabado,domingo.
+al ejecutarlo nos pide el año de 1980 al 2026, luego un numero del mes 1-12, luego dia del mes 1-31,y con eso nos dice q dia exacto es,si es lunes,martes,miercoles,jueves,viernes,sabado,domingo. 
+![Ejecución del programa](capturas/ejecucion.png)
 
 ### mensaje secretro
-ver que el mensaje sea valido y secreto 
+ver que el mensaje sea valido y secreto.
